@@ -54,3 +54,4 @@ Awesome Firebird lists
 * [Beekeeper Studio](https://www.beekeeperstudio.io/db/firebird-client/)
 * [VisuaLeaf](https://visualeaf.com/database/firebird/)
 * [tablex](https://github.com/tablex-org/tablex)
+* [DbSchema](https://dbschema.com/databases/firebird/)
