@@ -31,7 +31,7 @@ Awesome Firebird lists
 * Erlang: [efirebirdsql](https://github.com/nakagami/efirebirdsql)
 * Rust: [rsfbclient](https://github.com/fernandobatels/rsfbclient/), [firebirust](https://github.com/nakagami/firebirust)
 * Perl: [Perl-dbd-firebird](https://github.com/mariuz/perl-dbd-firebird)
-* Dart: [fbdb](https://github.com/hipercompl/fbdb)
+* Dart: [fbdb](https://github.com/hipercompl/fbdb); embedded engine for Flutter: [fb_5_embedded](https://github.com/hipercompl/fb_5_embedded) (Android), [fb_ios_embedded](https://github.com/vkruglik/fb_ios_embedded) (iOS)
 * Julia: [Firebird.il](https://github.com/nakagami/Firebird.jl)
 * V: [einar-hjortdal/firebird](https://github.com/einar-hjortdal/firebird)
 
